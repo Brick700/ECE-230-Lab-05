@@ -20,8 +20,9 @@ the constraints file maps your inputs and outputs to real pins on the FPGA.
 ## Lab Questions
 
 ### 1 - Explain the role of the Top Level file.
-
+The role of the top level file is to define the the inputs and outputs. If not excuted properly the code will not run as intened as we found out in this lab.
 ### 2 - Explain the function of the Constraints file.
-
+The contraints files allows for the code to  activate the physical details on the board to allow it to run properly. 
 ### 3 - Was the selection of Minterm and Maxterm correct for each circuit? What would you have chosen?
+The selection of the minterms & maxterms was the correct as it gave us the minimum amount of gates needed for the circuit.  
 
